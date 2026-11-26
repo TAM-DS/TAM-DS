@@ -11,6 +11,38 @@ I build enterprise AI for decisions where money, risk, and accountability matter
 
 ---
 
+## Featured — DEALForce: what could change this conclusion?
+
+**[DEALForce](https://github.com/TAM-DS/DEALForce)** — an ERCOT research workspace connecting deterministic economics, source-linked context and human review.
+
+A fictional battery project clears the base-case screen at **$6.83m NPV and 12.3% IRR**. Change load realization to 35% and delay operations by 12 months: the conclusion flips to **Rework the thesis**, at **−$5.14m NPV and 8.5% IRR**. Applying new assumptions invalidates the previous sign-off.
+
+[![DEALForce research brief with base-case economics, evidence and human review](https://raw.githubusercontent.com/TAM-DS/DEALForce/main/docs/images/research-workspace.png)](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md)
+
+**The review question:** what evidence supports the claim, what remains unproven, and which assumptions could reverse the decision? The evidence room separates ERCOT source context from synthetic project inputs and model rules. Reviewers can inspect a primary notice alongside its bounded interpretation, challenge assumptions, record a rationale and export the brief.
+
+[Explore the visual walkthrough](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md) · [Follow E01 from source to claim](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md#follow-e01-from-primary-source-to-bounded-claim) · [Run the keyless demo](https://github.com/TAM-DS/DEALForce#run-locally)
+
+*Synthetic project economics and scripted research roles; nine automated tests cover calculations and local integrity checks. Browser-local reviews are unauthenticated, and the local hash chain is not tamper-proof. No live research agents, market feed or investment execution.*
+
+---
+
+## Featured — Jackline: check authority before the agent acts
+
+**[Jackline](https://github.com/TAM-DS/jackline)** — a governed runtime layer for agent integrations. *Clip in. Work freely. Never go overboard.*
+
+A model can propose a tool call. Jackline checks the configured task grant, deterministic policy, rate limits, required approval and budget before invoking an integrated tool. Secure-mode approvals use separate Ed25519 reviewer keys and bind to the exact call, policy and expiry; the runtime rechecks authority after review.
+
+**The failure story matters:** durable execution intent prevents automatic retries when a crash leaves the outcome uncertain. A hash-chained, HMAC-signed ledger records decisions; externally retained anchors help detect tail truncation.
+
+[![Jackline offline demo showing denied calls, human review, throttling and a verified ledger](https://raw.githubusercontent.com/TAM-DS/jackline/main/docs/demo.png)](https://github.com/TAM-DS/jackline#the-demo-no-api-key-no-network-1-second)
+
+[Run the offline demo](https://github.com/TAM-DS/jackline#the-demo-no-api-key-no-network-1-second) · [Inspect the enforcement contract](https://github.com/TAM-DS/jackline/blob/main/docs/enforcement.md) · [Review CI](https://github.com/TAM-DS/jackline/actions/workflows/ci.yml)
+
+*Controls apply to calls routed through Jackline; it is not an OS sandbox. The demo uses a scripted model, simulated side effects and trusted-local approvals. The screenshot is the original 0.1.0 run; current behavior and limits are documented in the repository. DEALForce and Jackline are separate projects, not an integrated deployment.*
+
+---
+
 ## Featured — DeadBolt: find leaked keys, review agent authority
 
 **[DeadBolt](https://github.com/TAM-DS/deadbolt)** · **[GitHub Marketplace Action](https://github.com/marketplace/actions/deadbolt-secret-agent-authority-scan)** · **[v0.1.0 release](https://github.com/TAM-DS/deadbolt/releases/tag/v0.1.0)**
@@ -100,6 +132,7 @@ Business value first. Inspectable engineering behind every claim.
 
 **Make accountability visible.** Build explicit authorization boundaries, accountable ownership, and traceable evidence for human review.
 
+- **[Jackline](https://github.com/TAM-DS/jackline)** — Scoped runtime grants, deterministic policy, signed approvals and replayable decision evidence for integrated calls.
 - **[DeadBolt](https://github.com/TAM-DS/deadbolt)** — Offline secret and agent-config scanning, SARIF reports and a published GitHub Action; human-reviewed remediation.
 - **[Penumbra](https://github.com/TAM-DS/penumbra)** — Evidence-linked counterintelligence, scoped tools, reviewed containment and signed audit records.
 - **[VANGUARD-Guard](https://github.com/TAM-DS/vanguard-guard)** — AI inventory, risk assessment, and ownership workflows.
@@ -114,6 +147,7 @@ Business value first. Inspectable engineering behind every claim.
 
 **Keep research and execution accountable.** Connect financial and operational context with research tools, supply-chain decision support, and controlled execution.
 
+- **[DEALForce](https://github.com/TAM-DS/DEALForce)** — ERCOT scenario research, explicit evidence limits and review tied to the current assumptions.
 - **[Capital Markets Research Desk](https://github.com/TAM-DS/capital-markets-research-desk)** — Historical research and fixed-rule holdout evaluation.
 - **[Energy Equity Investment Gems](https://github.com/TAM-DS/energy-equity-investment-gems)** — Explicit momentum, volatility, and liquidity screening.
 - **[BALLAST](https://github.com/TAM-DS/ballast)** — Energy-route and semiconductor supply-chain scenarios.
