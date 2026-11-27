@@ -2,7 +2,7 @@
 
 **AI Solutions Engineering & Technical Sales | Enterprise Discovery to Deployment | Advisory & Governance | Business Value First**  
 Based in Austin. Open to in-office or hybrid opportunities within Texas and meaningful business travel.  
-[Website](https://tam-ds.github.io/) · [Email](mailto:tmanning@post.harvard.edu) · [LinkedIn](https://www.linkedin.com/in/tracymanning) · [X](https://x.com/AgenticArch1) · [XERJC](https://hub.xerj.org/contributors/TAM-DS)
+[Website](https://tam-ds.github.io/) · [Email](mailto:tmanning@post.harvard.edu) · [LinkedIn](https://www.linkedin.com/in/tracymanning) · [X](https://x.com/AgenticArch1) · [XERJ contributor](https://hub.xerj.org/contributors/TAM-DS)
 
 
 I build enterprise AI for decisions where money, risk, and accountability matter—connecting financial-services experience with AI architecture, infrastructure economics, and controlled execution.
@@ -24,7 +24,9 @@ A fictional battery project clears the base-case screen at **$6.83m NPV and 12.3
 
 [Explore the visual walkthrough](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md) · [Follow E01 from source to claim](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md#follow-e01-from-primary-source-to-bounded-claim) · [Run the keyless demo](https://github.com/TAM-DS/DEALForce#run-locally)
 
-*Synthetic project economics and scripted research roles; nine automated tests cover calculations and local integrity checks. Browser-local reviews are unauthenticated, and the local hash chain is not tamper-proof. No live research agents, market feed or investment execution.*
+**Now connected to Jackline:** an optional local release service binds a separately signed reviewer decision to the exact brief and current revision. Expired approvals are denied; changed assumptions require a fresh decision. [Inspect the release integration](https://github.com/TAM-DS/DEALForce/blob/main/docs/governed-release.md).
+
+*Synthetic economics and scripted research roles. Nine JavaScript model tests and 17 Python integration tests cover the two modes. The keyless static demo retains browser-local, unauthenticated reviews; the local governed mode verifies reviewer keys. Neither grants investment or trading authority.*
 
 ---
 
@@ -36,11 +38,15 @@ A model can propose a tool call. Jackline checks the configured task grant, dete
 
 **The failure story matters:** durable execution intent prevents automatic retries when a crash leaves the outcome uncertain. A hash-chained, HMAC-signed ledger records decisions; externally retained anchors help detect tail truncation.
 
-[![Jackline offline demo showing denied calls, human review, throttling and a verified ledger](https://raw.githubusercontent.com/TAM-DS/jackline/main/docs/demo.png)](https://github.com/TAM-DS/jackline#the-demo-no-api-key-no-network-1-second)
+**Working integration — DEALForce × Jackline:** prepare a frozen research brief, inspect its document hash, sign a release decision in a separate terminal, then check authority at release. The recorded walkthrough shows an expired approval denied and revision 2 released while revision 1 remains stale. Release approves publication of the research bytes, not the investment conclusion.
+
+[![DEALForce governed mode showing revision 2 released and revision 1 stale](https://raw.githubusercontent.com/TAM-DS/DEALForce/main/docs/images/jackline-released-revision.png)](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md#govern-release-with-jackline)
+
+[Inspect the release walkthrough](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md#govern-release-with-jackline) · [Read the local setup and threat model](https://github.com/TAM-DS/DEALForce/blob/main/docs/governed-release.md)
 
 [Run the offline demo](https://github.com/TAM-DS/jackline#the-demo-no-api-key-no-network-1-second) · [Inspect the enforcement contract](https://github.com/TAM-DS/jackline/blob/main/docs/enforcement.md) · [Review CI](https://github.com/TAM-DS/jackline/actions/workflows/ci.yml)
 
-*Controls apply to calls routed through Jackline; it is not an OS sandbox. The demo uses a scripted model, simulated side effects and trusted-local approvals. The screenshot is the original 0.1.0 run; current behavior and limits are documented in the repository. DEALForce and Jackline are separate projects, not an integrated deployment.*
+*Controls apply to calls routed through Jackline; it is not an OS sandbox. The standalone offline demo uses a scripted model and simulated side effects. DEALForce’s optional local integration uses separate reviewer keys; this single-host reference is not an enterprise identity service or production deployment.*
 
 ---
 
@@ -56,7 +62,19 @@ A leaked key is only part of the problem. DeadBolt scans local files, staged cha
 
 [Run the Mac/Linux demo](https://github.com/TAM-DS/deadbolt#quick-start--macos-and-linux) · [Inspect the checks](https://github.com/TAM-DS/deadbolt/actions/workflows/ci.yml) · [Review the security scope](https://github.com/TAM-DS/deadbolt/blob/main/SECURITY.md)
 
-DeadBolt adds a **before-commit/build** check to the portfolio: GuardRails-MCP evaluates prompts before release, Agent Foundry governs validation and deployment, and Penumbra investigates threats at runtime.
+**Used in the portfolio:** [Jackline’s CI runs the published DeadBolt Action](https://github.com/TAM-DS/jackline/blob/main/.github/workflows/ci.yml) with a low-severity failure threshold. DeadBolt checks the repository before build; Jackline checks authority at the integrated execution boundary.
+
+## Part of a governed-agent lifecycle
+
+| Stage | Project | Question it answers |
+|---|---|---|
+| Before commit / build | [DeadBolt](https://github.com/TAM-DS/deadbolt) | Did a credential or risky agent configuration enter code, history or an image? |
+| Before a prompt ships | [GuardRails-MCP](https://github.com/TAM-DS/guardrails-mcp) | Did the prompt change pass regression checks and produce reviewable evidence? |
+| Before and at deployment | [Agent Foundry](https://github.com/TAM-DS/agent-foundry) | Was the agent validated, evaluated and explicitly approved for deployment? |
+| While the agent works | [Jackline](https://github.com/TAM-DS/jackline) | Is this action, by this agent, for this task, allowed right now—and can we inspect the decision later? |
+| Detection and response | [Penumbra](https://github.com/TAM-DS/penumbra) | Can adversarial evidence manipulate the investigator, and do scoped controls block prohibited actions? |
+
+These are complementary reference projects. Implemented connections include **DeadBolt → Jackline CI** and **Jackline → DEALForce brief release**; the full table is not one deployed platform.
 
 ---
 
@@ -193,13 +211,15 @@ The governing design principle remains independent of provider: **explicit tool 
 
 ## Open-source reference engineering
 
-**XERJ Corpus Hub selection (2026) — SignalDesk Salesforce GET-only integration**
+**[XERJ Corpus Hub contributor — Tracy Anne Griffin Manning](https://hub.xerj.org/contributors/TAM-DS)**
 
-The XERJ team selected a bounded Salesforce GET-only preview implementation from [SignalDesk](https://github.com/TAM-DS/signaldesk-acquisition-intelligence) for inclusion in its public code-reference corpus. The selected work focuses on validation, fail-closed behavior, opt-out checks, and deterministic restrictions around enterprise API access.
+XERJ lists my SignalDesk Salesforce GET-only work as a selected implementation in its public code-reference corpus. The contributor page connects the author, repository and pinned source so AI coding agents can retrieve the implementation as an attributed worked example.
 
-**Engineering lesson:** The model may propose; the system determines what is authorized.
+**Verified November 27, 2026:** one corpus and one selected commit; the selected commit covers **three files and 307 lines**. The corpus indexes the whole repository at its pinned commit, not just those three files.
 
-*Selection for indexing is external recognition of an implementation—not certification, formal peer review, a universal reference standard, proof of agent adoption, or measured token savings. A direct corpus citation can be added when publicly verified.*
+[View the contributor profile](https://hub.xerj.org/contributors/TAM-DS) · [Explore the SignalDesk corpus](https://hub.xerj.org/corpus/tam-ds--signaldesk-acquisition-intelligence) · [Inspect the selected commit](https://github.com/TAM-DS/signaldesk-acquisition-intelligence/commit/282afef95868437a58e82205f0d5106835508bd9)
+
+*External corpus selection with attribution; not certification or a measurement of customer adoption.*
 
 ---
 
