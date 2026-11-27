@@ -2,7 +2,7 @@
 
 **AI Solutions Engineering & Technical Sales | Enterprise Discovery to Deployment | Advisory & Governance | Business Value First**  
 Based in Austin. Open to in-office or hybrid opportunities within Texas and meaningful business travel.  
-[Website](https://tam-ds.github.io/) · [Email](mailto:tmanning@post.harvard.edu) · [LinkedIn](https://www.linkedin.com/in/tracymanning) · [X](https://x.com/AgenticArch1) . [![XERJ Corpus Hub contributor](https://xerj.org)](https://hub.xerj.org/contributors/TAM-DS)
+[Website](https://tam-ds.github.io/) · [Email](mailto:tmanning@post.harvard.edu) · [LinkedIn](https://www.linkedin.com/in/tracymanning) · [X](https://x.com/AgenticArch1) · [![XERJ Corpus Hub contributor](https://xerj.org)](https://hub.xerj.org/contributors/TAM-DS)
 
 
 I build enterprise AI for decisions where money, risk, and accountability matter—connecting financial-services experience with AI architecture, infrastructure economics, and controlled execution.
