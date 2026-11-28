@@ -1,11 +1,13 @@
-<img src="banner.svg" alt="Tracy Anne Griffin Manning. AI Solutions Engineering &amp; Technical Sales | Enterprise Discovery to Deployment | Advisory &amp; Governance | Business Value First. Understand the workflow. Then build the AI." width="100%">
+<img src="banner.svg" alt="Tracy Anne Griffin Manning. Data &amp; AI Solutions Engineering | Technical Sales &amp; Advisory | Enterprise Delivery &amp; Governance. Understand the workflow. Then build the AI." width="100%">
 
-**AI Solutions Engineering & Technical Sales | Enterprise Discovery to Deployment | Advisory & Governance | Business Value First**  
-Based in Austin. Open to in-office or hybrid opportunities within Texas and meaningful business travel.  
+**Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance**
+
+Based in Austin. Open to remote roles, Texas hybrid or in-office opportunities, and regular on-site travel.
+
 [Website](https://tam-ds.github.io/) · [Email](mailto:tmanning@post.harvard.edu) · [LinkedIn](https://www.linkedin.com/in/tracymanning) · [X](https://x.com/AgenticArch1) · [XERJ contributor](https://hub.xerj.org/contributors/TAM-DS)
 
 
-I build enterprise AI for decisions where money, risk, and accountability matter—connecting financial-services experience with AI architecture, infrastructure economics, and controlled execution.
+I connect financial-services experience with hands-on data and AI engineering, technical sales, and executive advisory. My focus is forward-deployed delivery: understand the workflow, build reliable data foundations, and make the business decision inspectable.
 
 **Current:** Founder, Apex AI|ML  
 **Prior:** Minotaur Consulting · Office of the CIO · Wall Street
@@ -192,8 +194,8 @@ Business value first. Inspectable engineering behind every claim.
 
 | Repository | Focus |
 |---|---|
-| **[Databricks AI-Ready Lakehouse](https://github.com/TAM-DS/databricks-ai-ready-lakehouse)** | Governed Spark / PySpark pipelines, Unity Catalog, Delta Lake, read-only MCP boundaries |
-| **[Idempotent Data Engineering Foundation](https://github.com/TAM-DS/idempotent-data-engineering)** | One-command path from raw CSV to market intelligence with true idempotency |
+| **[Databricks AI-Ready Lakehouse](https://github.com/TAM-DS/databricks-ai-ready-lakehouse)** | PySpark across four Delta Lake tables, malformed-record quarantine, Unity Catalog lineage and read-only MCP boundaries; synthetic reference run |
+| **[Idempotent Data Engineering Foundation](https://github.com/TAM-DS/idempotent-data-engineering)** | SQL / DuckDB warehouse rebuild, dimensional modeling, analytical marts and snapshot MERGE; documented rerun limits |
 | **[FinOps for M&A Infrastructure DD](https://github.com/TAM-DS/infra-deal-room-finops)** | Modeled multi-cloud infrastructure risk scenarios (illustrative savings, not a client result) |
 | **[AI Infrastructure Intelligence](https://github.com/TAM-DS/ai-infra-command-tower-finops)** | Modeled multi-cloud GPU cost scenarios |
 
@@ -257,9 +259,9 @@ python -m streamlit run app.py
 
 ## What I bring
 
-**AI Solutions Engineering & Technical Sales | Enterprise Discovery to Deployment | Advisory & Governance | Business Value First**
+**Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance**
 
-Verifiable shipped code. Python, cloud architecture, and MCP integration. Bounded tool authority and model evaluation. Founder-level ownership. Translation from an executive business problem to a reviewed technical decision.
+Verifiable shipped code. SQL, Python, PySpark, cloud architecture, and MCP integration. Bounded tool authority and model evaluation. Founder-level ownership. Translation from an executive business problem to a reviewed technical decision.
 
 These are reference implementations. They demonstrate architecture and controls a reviewer can inspect—not claims of paying customers or enterprise production deployment.
 
