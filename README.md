@@ -12,6 +12,8 @@ I connect financial-services experience with hands-on data and AI engineering, t
 **Current:** Founder, Apex AI|ML  
 **Prior:** Minotaur Consulting · Office of the CIO · Wall Street
 
+**Architecting with Claude:** the Claude Certified Architect exam is open only to staff at Claude Partner Network firms, so here is the evidence instead. All five exam areas are mapped to code you can run → **[Claude Architecture: Evidence](CLAUDE_ARCHITECTURE.md)**
+
 ---
 
 ## Featured — DEALForce: what could change this conclusion?
