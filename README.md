@@ -9,6 +9,10 @@ Based in Austin. Open to remote roles, Texas hybrid or in-office opportunities, 
 
 I connect financial-services experience with hands-on data and AI engineering, technical sales, and executive advisory. My focus is forward-deployed delivery: understand the workflow, build reliable data foundations, and make the business decision inspectable.
 
+**Build for the 1%**
+
+I started in settlements, where 99% wasn’t good enough, so I learned to build for the 1%. That’s still how I design systems. Every number has to reconcile.
+
 **Current:** Founder, Apex AI|ML  
 **Prior:** Minotaur Consulting · Office of the CIO · Wall Street
 
