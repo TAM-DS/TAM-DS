@@ -16,6 +16,16 @@ I connect financial-services experience with hands-on data and AI engineering, t
 
 ---
 
+## Featured — Ads Measurement Lakehouse
+
+**[Ads Measurement Lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse)** — auditable ad-impression billing from Kafka to Apache Iceberg, with Spark reading the same tables.
+
+In a simulated connected-TV outage, late and duplicate beacons still reconciled to **7,212 billable impressions out of 7,212 that aired**. The streaming demo also kills the consumer mid-batch to test recovery. Invoices close on an event-time watermark, with late arrivals recorded as adjustments. The erasure demo checks the underlying files and metadata.
+
+[Read the demo results](https://github.com/TAM-DS/ads-measurement-lakehouse#phase-1-what-one-run-shows) · [Open the portfolio evidence brief](https://tam-ds.github.io/evidence.html#ads-measurement-lakehouse)
+
+---
+
 ## Featured — DEALForce: what could change this conclusion?
 
 **[DEALForce](https://github.com/TAM-DS/DEALForce)** — an ERCOT research workspace connecting deterministic economics, source-linked context and human review.
