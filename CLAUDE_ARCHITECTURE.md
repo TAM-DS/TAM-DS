@@ -62,6 +62,7 @@ These numbers come from a reference implementation on six synthetic orgs, not cu
 | **FirstSync's agent is locked down at the SDK level:** no built-in tools, an explicit allowlist of the 11 MCP tools, strict MCP config, no inherited settings, a turn cap and a dollar cap | [`agent.py`, `ClaudeAgentOptions`](https://github.com/TAM-DS/firstsync/blob/main/src/firstsync/agent.py) | **Least privilege is set in configuration, not left to the prompt.** `tools=[]` and `setting_sources=[]` mean the agent has no file, shell or web access to fall back on |
 | **Only the environment variables the server needs are passed to it** (`FIRSTSYNC_*`, `SF_*`) | same file | The MCP subprocess gets those variables and nothing else from the parent environment |
 | **Jackline and DeadBolt were built with Claude as the build agent.** I set the design and the security boundaries. Jackline then went through adversarial review and runtime hardening with a second model | [Jackline: how it was built](https://github.com/TAM-DS/jackline#how-it-was-built) · [DeadBolt](https://github.com/TAM-DS/deadbolt) | I use the same pattern I build: the model proposes, I decide what ships. DeadBolt guards Jackline's own CI |
+| **ads-measurement-lakehouse, built in three phases with Claude Code as the build agent.** A project `CLAUDE.md` lists the rules the agent may not break: billing matches ground truth, never weaken an audit, erasure is proven on disk, invoices are immutable, offsets are written last | [`CLAUDE.md`](https://github.com/TAM-DS/ads-measurement-lakehouse/blob/main/CLAUDE.md) · [PR #1](https://github.com/TAM-DS/ads-measurement-lakehouse/pull/1) · [PR #2](https://github.com/TAM-DS/ads-measurement-lakehouse/pull/2) · [PR #3](https://github.com/TAM-DS/ads-measurement-lakehouse/pull/3) | **Each rule is backed by a test or a demo check, and each phase shipped as a pull request I merged with CI green.** The checks caught real bugs during the build: a timezone bug that made snapshot expiry do nothing, a watermark that never counted late data, and 142 old manifests still holding an erased viewer's id |
 | **A Claude Desktop config for Jackline** | [`examples/claude_desktop_config.json`](https://github.com/TAM-DS/jackline/blob/main/examples/claude_desktop_config.json) | Governance goes in as config, so teams don't have to rewrite their servers |
 
 ## 4 · Prompt engineering and structured output
@@ -94,6 +95,18 @@ These numbers come from a reference implementation on six synthetic orgs, not cu
 - **Small model against large.** I read Haiku's five misses one by one. Three were a protocol slip and two were real, and the one it didn't flag traced partly to a tool description, which I then rewrote.
 - **The history is written down.** The prompt was revised once and the answer keys twice after seeing results, and [the log is public](https://github.com/TAM-DS/firstsync/blob/main/docs/week2-first-eval.md).
 
+## Data engineering, built the same way
+
+[**ads-measurement-lakehouse**](https://github.com/TAM-DS/ads-measurement-lakehouse) is an ad measurement lakehouse, from Kafka to Apache Iceberg. Claude Code was the build agent; the system itself uses no model. Each phase reports a pass or fail on every claim, and CI runs all of it on every push.
+
+| Phase | What it shows | Result |
+| --- | --- | --- |
+| [1 · Lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse#phase-1-what-one-run-shows) | Event-time billing through a simulated connected-TV outage, write-audit-publish on Iceberg branches, compaction, an erasure proven by reading every file and manifest on disk | 7,212 impressions billed, 7,212 aired. A corrupted batch never reached `main` |
+| [2 · Streaming](https://github.com/TAM-DS/ads-measurement-lakehouse#phase-2-streaming-from-kafka) | Kafka with a registered Avro contract, event-time watermarks, offsets stored in Iceberg, invoices that close on the watermark, a consumer killed mid-batch | Every beacon landed once after the crash. Invoices matched what aired, and the same numbers came out against real Kafka (Redpanda) |
+| [3 · Production stack](https://github.com/TAM-DS/ads-measurement-lakehouse#phase-3-object-storage-a-rest-catalog-and-spark-on-the-same-tables) | An Iceberg REST catalog on S3-compatible storage, with Spark on the same tables PyIceberg wrote | A merge-on-read delete hid a viewer but left 9 data files holding them; Spark's maintenance procedures removed every trace |
+
+Try it: `pip install git+https://github.com/TAM-DS/ads-measurement-lakehouse` then `adlake demo`. No Java, no cloud account, no API key.
+
 ## Honest limits
 
 These are reference implementations, not products with customers. FirstSync's Salesforce REST client has been tested against mocked HTTP and not yet against a live org. Penumbra's CI runs its deterministic agents. Its Claude tool-use loop is tested against a fake client, and no Claude eval results for Penumbra are published yet. The limits for each project are listed in that project's README.
@@ -107,3 +120,4 @@ These are reference implementations, not products with customers. FirstSync's Sa
 | While the agent works | [Jackline](https://github.com/TAM-DS/jackline): is this action allowed right now, and can we prove it later? |
 | Detection and response | [Penumbra](https://github.com/TAM-DS/penumbra): is a hijacked agent or an insider active? |
 | A full deployment | [FirstSync](https://github.com/TAM-DS/firstsync): customer onboarding with Claude, approved by a person, live |
+| The data underneath | [ads-measurement-lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse): billing that matches what aired, and an erasure you can prove |
