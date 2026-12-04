@@ -192,10 +192,11 @@ Business value first. Inspectable engineering behind every claim.
 
 ## Data & platform foundations
 
-**Multi-cloud (AWS, GCP) and Databricks lakehouse engineering** — governed data pipelines, Unity Catalog, and infrastructure economics an executive can inspect.
+**Multi-cloud (AWS, GCP), Databricks and Apache Iceberg lakehouse engineering** — governed data pipelines, streaming, Unity Catalog, and infrastructure economics an executive can inspect.
 
 | Repository | Focus |
 |---|---|
+| **[Ads Measurement Lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse)** | Kafka to Apache Iceberg: event-time billing through late and duplicate beacons, write-audit-publish, exactly-once streaming with watermarks, invoices closed on the watermark, erasure proven on disk; REST catalog on S3 with Spark on the same tables. Synthetic data, every claim checked in CI |
 | **[Databricks AI-Ready Lakehouse](https://github.com/TAM-DS/databricks-ai-ready-lakehouse)** | PySpark across four Delta Lake tables, malformed-record quarantine, Unity Catalog lineage and read-only MCP boundaries; synthetic reference run |
 | **[Idempotent Data Engineering Foundation](https://github.com/TAM-DS/idempotent-data-engineering)** | SQL / DuckDB warehouse rebuild, dimensional modeling, analytical marts and snapshot MERGE; documented rerun limits |
 | **[FinOps for M&A Infrastructure DD](https://github.com/TAM-DS/infra-deal-room-finops)** | Modeled multi-cloud infrastructure risk scenarios (illustrative savings, not a client result) |
@@ -238,6 +239,16 @@ XERJ lists my SignalDesk Salesforce GET-only work as a selected implementation i
 **[Open the interactive BALLAST walkthrough](https://tam-ds.github.io/demo.html)** — no login, installation, or API key. Compare synthetic energy and semiconductor scenarios and replay denied versus approved mitigation outcomes.
 
 This hosted browser walkthrough uses precomputed results from the Python engine. It is not a hosted Python backend, authenticated approval service, or live trading system. [Inspect the exporter](https://github.com/TAM-DS/ballast/blob/main/scripts/export_demo.py) and [CI results](https://github.com/TAM-DS/ballast/actions/workflows/ci.yml).
+
+### Run a lakehouse in one command
+
+```bash
+pip install git+https://github.com/TAM-DS/ads-measurement-lakehouse
+adlake demo          # event-time billing, write-audit-publish, maintenance, provable erasure
+adlake stream-demo   # streaming with a crash in the middle; invoices still match what aired
+```
+
+No Java, cloud account or API key. Each demo prints a pass or fail for every claim.
 
 ### Run the full applications locally
 
