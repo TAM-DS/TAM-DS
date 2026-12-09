@@ -1,6 +1,6 @@
-<img src="banner.svg" alt="Tracy Anne Griffin Manning. Data &amp; AI Solutions Engineering | Technical Sales &amp; Advisory | Enterprise Delivery &amp; Governance. Understand the workflow. Then build the AI." width="100%">
+<img src="banner.svg" alt="Tracy Anne Griffin Manning. Data &amp; AI Solutions Engineering | Technical Sales &amp; Advisory | Enterprise Delivery &amp; Governance | AWS · GCP · Databricks | Governed Agentic AI. Understand the workflow. Then build the AI." width="100%">
 
-**Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance**
+**Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance | AWS · GCP · Databricks | Governed Agentic AI**
 
 Based in Austin. Open to remote roles, Texas hybrid or in-office opportunities, and regular on-site travel.
 
@@ -286,7 +286,7 @@ python -m streamlit run app.py
 
 ## What I bring
 
-**Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance**
+**Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance | AWS · GCP · Databricks | Governed Agentic AI**
 
 Verifiable shipped code. SQL, Python, PySpark, cloud architecture, and MCP integration. Bounded tool authority and model evaluation. Founder-level ownership. Translation from an executive business problem to a reviewed technical decision.
 
