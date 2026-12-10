@@ -20,6 +20,28 @@ I started in settlements, where 99% wasn’t good enough, so I learned to build 
 
 ---
 
+## Featured — BingeBook
+
+**I built a prediction market. With play money.**
+
+[BingeBook](https://github.com/TAM-DS/bingebook) brings streaming culture and Wall Street order books together to help ad teams decide when to review pricing during a live event.
+
+Sales planners, ad ops, content marketing and a forecast agent trade play-money contracts on whether peak five-minute average viewership will reach 25 million. When the odds stay high, BingeBook recommends a CPM-floor review for the remaining ad breaks. The recommendation stays pending until a reviewer signs off.
+
+[![Simulated event live-005. The 80% rule triggered at minute 76. YES closed at 93%.](bingebook-probability.svg)](https://tam-ds.github.io/bingebook/)
+
+| **300/300** | **13% lower** | **12 minutes** |
+| :---: | :---: | :---: |
+| Settlements reconciled to the share | Forecast error vs. the average participant | Median warning at the 70% threshold |
+
+Across 300 synthetic events, the original 80% rule raised zero false alarms and caught 25% of sellouts. Replaying the price paths at 70% yielded 94% precision, 46% recall and a 12-minute median warning. The measurements set the threshold. A hash-chained ledger detects edits to settlement records.
+
+**Python · DuckDB · Kafka / Redpanda · LMSR · Brier scoring · Hash-chained ledger**
+
+[Open the dashboard](https://tam-ds.github.io/bingebook/) · [Explore the repository](https://github.com/TAM-DS/bingebook)
+
+---
+
 ## Featured — Ads Measurement Lakehouse
 
 **[Ads Measurement Lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse)** — auditable ad-impression billing from Kafka to Apache Iceberg, with Spark reading the same tables.
