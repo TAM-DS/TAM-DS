@@ -4,7 +4,7 @@
 
 Former Wall Street settlement trader turned data and AI solutions engineer. I build governed AI and data systems where every number reconciles and every action has an owner.
 
-Austin, Texas · open to remote, Texas hybrid or in-office, and regular travel
+Austin, Texas · open to remote, hybrid or in-office · open to relocating to Dallas–Fort Worth · regular travel
 
 [**Portfolio**](https://tam-ds.github.io/) · [LinkedIn](https://www.linkedin.com/in/tracymanning) · [Email](mailto:tmanning@post.harvard.edu) · [X](https://x.com/AgenticArch1) · [XERJ contributor](https://hub.xerj.org/contributors/TAM-DS)
 
@@ -25,7 +25,7 @@ Austin, Texas · open to remote, Texas hybrid or in-office, and regular travel
 | **[Ads Signals & Measurement Lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse)** | Bills advertisers for what aired through late and duplicate connected-TV beacons, on Kafka, Iceberg and Spark | **7,212 / 7,212** impressions reconciled through an outage and a crash |
 | **[BingeBook](https://github.com/TAM-DS/bingebook)** · [live](https://tam-ds.github.io/bingebook/) | Internal prediction market for live-event ad yield, with human-approved CPM-floor alerts | **300 / 300** settlements reconciled · **94%** alert precision, 12-min warning |
 | **[FirstSync](https://github.com/TAM-DS/firstsync)** · [demo](https://tam-ds.github.io/firstsync/) | Claude proposes Salesforce mappings; approval binds to the exact proposal before anything loads | **29 / 29** fields mapped on a held-out org |
-| **[Arbiter-MCP](https://github.com/TAM-DS/arbiter-MCP)** | MCP tool that hands routine coding subtasks to a free local model and keeps hard ones with the frontier agent; optional Rust policy gate | **23 / 28** local outputs passed on a laptop, every rejection justified · **$0** API spend |
+| **[Arbiter-MCP](https://github.com/TAM-DS/arbiter-MCP)** | MCP tool that hands routine coding subtasks to a free local model and keeps hard ones with the frontier agent; optional Rust policy gate | **92%** routing vs. a 40% baseline · **23 / 28** local outputs passed, every rejection justified · **$0** API spend |
 | **[Jackline](https://github.com/TAM-DS/jackline)** | Governed agent runtime: grants, policy, budgets and signed approvals before every tool call | Ed25519 approvals · hash-chained audit ledger |
 | **[DeadBolt](https://github.com/TAM-DS/deadbolt)** · [Marketplace](https://github.com/marketplace/actions/deadbolt-secret-agent-authority-scan) | Blocks leaked secrets and over-privileged agent configs in CI | **21** rules · **9** MCP checks · **60** tests |
 
@@ -44,7 +44,7 @@ Austin, Texas · open to remote, Texas hybrid or in-office, and regular travel
 - [AI Infrastructure Intelligence](https://github.com/TAM-DS/ai-infra-command-tower-finops): cloud and GPU spend linked to decisions
 - [GuardRails-MCP](https://github.com/TAM-DS/guardrails-mcp): prompt-regression gates for agents
 - [BALLAST](https://tam-ds.github.io/demo.html): interactive supply-chain risk walkthrough, no login
-- [Evidence explorer](https://tam-ds.github.io/evidence.html): all 20 projects, filterable by business problem
+- [Evidence explorer](https://tam-ds.github.io/evidence.html): all 21 projects, filterable by business problem
 
 </details>
 
