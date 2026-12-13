@@ -33,6 +33,19 @@ Austin, Texas · open to remote, hybrid or in-office · open to relocating to Da
 
 **Built with Claude Code.** The Claude architect exam is limited to partner-network firms, so the evidence is here instead: **[Claude Architecture: Evidence](CLAUDE_ARCHITECTURE.md)**.
 
+
+### OpenAI · Codex · Dot
+
+I use **OpenAI** models and APIs for bounded research, structured outputs and agent proposals; **Codex** for repository-level implementation, debugging, code review and test-driven iteration; and **Dot** for persistent agentic work across multi-step projects. The tools accelerate delivery; deterministic tests, policy gates, human approvals and inspectable evidence determine what ships.
+
+Selected implementation evidence:
+
+- [Monster Light](https://github.com/TAM-DS/monster-light): OpenAI-backed proposals, human authorization, fresh execution evidence and deterministic portfolio validation — **532 tests, 58 subtests**. Paper trading only; no broker or real-money execution.
+- [SignalDesk](https://github.com/TAM-DS/signaldesk-acquisition-intelligence): OpenAI-powered, evidence-linked acquisition research with bounded activity, Do Not Contact controls and read-only Salesforce access; selected for the XERJ public code-reference corpus.
+- [Capital Markets Research Desk](https://github.com/TAM-DS/capital-markets-research-desk): calculated market evidence, chronological holdout evaluation and optional skeptical CrewAI review — **45 tests**.
+- [Idempotent Data Engineering](https://github.com/TAM-DS/idempotent-data-engineering): SQL / DuckDB warehouse modeling, analytical marts and MERGE-based snapshot updates.
+
+
 <details>
 <summary><b>More projects</b></summary>
 
