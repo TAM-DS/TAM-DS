@@ -24,6 +24,7 @@ Austin, Texas · open to remote, hybrid or in-office · open to relocating to Da
 | :--- | :--- | :--- |
 | **[Ads Signals & Measurement Lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse)** | Bills advertisers for what aired through late and duplicate connected-TV beacons, on Kafka, Iceberg and Spark | **7,212 / 7,212** impressions reconciled through an outage and a crash |
 | **[BingeBook](https://github.com/TAM-DS/bingebook)** · [live](https://tam-ds.github.io/bingebook/) | Internal prediction market for live-event ad yield, with human-approved CPM-floor alerts | **300 / 300** settlements reconciled · **94%** alert precision, 12-min warning |
+| **[Mandate](https://github.com/TAM-DS/mandate)** | Clears, blocks or refuses a sponsor's spot in a live broadcast against exclusivity, regional rules, caps and brand safety; SQL + Cypher graph + vector search behind an evidence-based refusal gate, over MCP | **40 / 40** correct, **0** false clears · plain RAG over the same facts: 24 / 40, 14 false clears |
 | **[FirstSync](https://github.com/TAM-DS/firstsync)** · [demo](https://tam-ds.github.io/firstsync/) | Claude proposes Salesforce mappings; approval binds to the exact proposal before anything loads | **29 / 29** fields mapped on a held-out org |
 | **[Arbiter-MCP](https://github.com/TAM-DS/arbiter-MCP)** | MCP tool that hands routine coding subtasks to a free local model and keeps hard ones with the frontier agent; optional Rust policy gate | **92%** routing vs. a 40% baseline · **23 / 28** local outputs passed, every rejection justified · **$0** API spend |
 | **[Jackline](https://github.com/TAM-DS/jackline)** | Governed agent runtime: grants, policy, budgets and signed approvals before every tool call | Ed25519 approvals · hash-chained audit ledger |
@@ -57,7 +58,7 @@ Selected implementation evidence:
 - [AI Infrastructure Intelligence](https://github.com/TAM-DS/ai-infra-command-tower-finops): cloud and GPU spend linked to decisions
 - [GuardRails-MCP](https://github.com/TAM-DS/guardrails-mcp): prompt-regression gates for agents
 - [BALLAST](https://tam-ds.github.io/demo.html): interactive supply-chain risk walkthrough, no login
-- [Evidence explorer](https://tam-ds.github.io/evidence.html): all 21 projects, filterable by business problem
+- [Evidence explorer](https://tam-ds.github.io/evidence.html): all 22 projects, filterable by business problem
 
 </details>
 
