@@ -1,8 +1,8 @@
-<img src="banner.svg" alt="Tracy Anne Griffin Manning. Understand the workflow. Then build the AI." width="100%">
+<img src="banner.svg" alt="Tracy Anne Griffin Manning. Build for the 1%. Every number has to reconcile." width="100%">
 
 **Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance | AWS · GCP · Databricks | Governed Agentic AI**
 
-Former Wall Street settlement trader turned data and AI solutions engineer. I build governed AI and data systems where every number reconciles and every action has an owner.
+Former Wall Street settlement trader turned data and AI solutions engineer. I build governed AI and data systems that flag exceptions and give every action an owner.
 
 Austin, Texas · open to remote, hybrid or in-office · open to relocating to Dallas–Fort Worth · regular travel
 
