@@ -51,7 +51,6 @@ Selected implementation evidence:
 <summary><b>More projects</b></summary>
 
 - [DEALForce](https://github.com/TAM-DS/DEALForce): ERCOT investment research where changed assumptions invalidate prior sign-off
-- [Penumbra](https://github.com/TAM-DS/penumbra): five-layer AI counterintelligence with dual-approver containment
 - [SignalDesk](https://github.com/TAM-DS/signaldesk-acquisition-intelligence): source-linked research with read-only Salesforce access, selected for the [XERJ corpus](https://hub.xerj.org/contributors/TAM-DS)
 - [Agent Foundry](https://github.com/TAM-DS/agent-foundry): agent validation and approval, verified on AWS
 - [Databricks AI-Ready Lakehouse](https://github.com/TAM-DS/databricks-ai-ready-lakehouse): governed Delta Lake pipeline with Unity Catalog lineage
