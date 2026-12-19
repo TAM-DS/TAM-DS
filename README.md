@@ -37,20 +37,28 @@ Austin, Texas · open to remote, hybrid or in-office · open to relocating to Da
 **Built with Claude Code.** The Claude architect exam is limited to partner-network firms, so the evidence is here instead: **[Claude Architecture: Evidence](CLAUDE_ARCHITECTURE.md)**.
 
 
-### OpenAI · Codex · Dot
+### No badge. Just receipts.
 
-I use **OpenAI** models and APIs for bounded research, structured outputs and agent proposals; **Codex** for repository-level implementation, debugging, code review and test-driven iteration; and **Dot** for persistent agentic work across multi-step projects. The tools accelerate delivery; deterministic tests, policy gates, human approvals and inspectable evidence determine what ships.
+**GPT · Codex · Dot**  |  **[Play GlassHouse](https://tam-ds.github.io/glasshouse/)**
 
-Selected implementation evidence:
+One ad report shows 78 of 120 households reached. Remove one known household and the next report shows 77 of 119. Would you release it?
 
-- [Monster Light](https://github.com/TAM-DS/monster-light): OpenAI-backed proposals, human authorization, fresh execution evidence and deterministic portfolio validation — **532 tests, 58 subtests**. Paper trading only; no broker or real-money execution.
-- [SignalDesk](https://github.com/TAM-DS/signaldesk-acquisition-intelligence): OpenAI-powered, evidence-linked acquisition research with bounded activity, Do Not Contact controls and read-only Salesforce access; selected for the XERJ public code-reference corpus.
-- [Capital Markets Research Desk](https://github.com/TAM-DS/capital-markets-research-desk): calculated market evidence, chronological holdout evaluation and optional skeptical CrewAI review — **45 tests**.
-- [Idempotent Data Engineering](https://github.com/TAM-DS/idempotent-data-engineering): SQL / DuckDB warehouse modeling, analytical marts and MERGE-based snapshot updates.
+I use OpenAI’s GPT models for research and proposals, Codex to implement and test changes, and Dot to carry context across work sessions. These seven architecture topics are my own portfolio framework. The results below come from demos, simulations and validation runs.
 
+| Architecture topic | Project | What you can verify |
+| :--- | :--- | :--- |
+| **01 · Privacy engineering** | [GlassHouse](https://github.com/TAM-DS/glasshouse-) | [Play the reviewer](https://tam-ds.github.io/glasshouse/). The second report reveals that the omitted household saw the ad. Change the release history and watch the decision change. |
+| **02 · Ad measurement** | [Ads Measurement Lakehouse](https://github.com/TAM-DS/ads-measurement-lakehouse) | [Trace the invoice](https://github.com/TAM-DS/ads-measurement-lakehouse/blob/main/docs/walkthrough.md). All **7,212** impressions reconcile by air date. Using arrival time would put **255** on the wrong day. |
+| **03 · Forecast evaluation** | [BingeBook](https://github.com/TAM-DS/bingebook) | [Compare review times](https://tam-ds.github.io/bingebook/#review). Replaying a 70% alert threshold instead of 80% gave **41 more timely reviews** at the cost of **4 false alarms**. Median lead rose from 5 to 12 minutes. |
+| **04 · Salesforce integration** | [SignalDesk](https://github.com/TAM-DS/signaldesk-acquisition-intelligence) | [Inspect the developer-org run](https://github.com/TAM-DS/signaldesk-acquisition-intelligence/blob/main/docs/SALESFORCE_DEV_ORG_VALIDATION.md). A read-only check of two synthetic leads blocked one and flagged one for review. **Zero CRM writes.** |
+| **05 · Agent authorization** | [Monster Light](https://github.com/TAM-DS/monster-light) | Follow a paper trade from AI proposal to human approval. The system checks fresh market evidence and portfolio state again before execution. |
+| **06 · Investment advisory** | [DEALForce](https://github.com/TAM-DS/DEALForce) | [Change the assumptions](https://github.com/TAM-DS/DEALForce/blob/main/docs/visual-walkthrough.md). A slower build-out moves the fictional project's NPV from **$6.83M to −$5.14M** and invalidates the prior sign-off. |
+| **07 · Data reliability** | [Idempotent Data Engineering](https://github.com/TAM-DS/idempotent-data-engineering) | [Check the replay](https://github.com/TAM-DS/idempotent-data-engineering/blob/main/docs/validation.md). Two retries produced **zero differences across 906,525 rows**, including timestamps. |
 
 <details>
 <summary><b>More projects</b></summary>
+
+- [Capital Markets Research Desk](https://github.com/TAM-DS/capital-markets-research-desk) combines historical holdout evaluation with a skeptical CrewAI review.
 
 - [DEALForce](https://github.com/TAM-DS/DEALForce): ERCOT investment research where changed assumptions invalidate prior sign-off
 - [SignalDesk](https://github.com/TAM-DS/signaldesk-acquisition-intelligence): source-linked research with read-only Salesforce access, selected for the [XERJ corpus](https://hub.xerj.org/contributors/TAM-DS)
