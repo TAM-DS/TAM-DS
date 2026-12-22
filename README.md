@@ -2,7 +2,7 @@
 
 **Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance | AWS · GCP · Databricks | Governed Agentic AI**
 
-Former Wall Street settlement trader turned data and AI solutions engineer. I build governed AI and data systems that flag exceptions and give every action an owner.
+I’m a commercially minded data and AI solutions engineer and former Wall Street settlement trader. I design data architectures and build AI agents that help teams make faster decisions about pricing, risk and where to invest.
 
 Austin, Texas · open to remote, hybrid or in-office · open to relocating to Dallas–Fort Worth · regular travel
 
