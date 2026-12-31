@@ -2,7 +2,11 @@
 
 **Data & AI Solutions Engineering | Technical Sales & Advisory | Enterprise Delivery & Governance | AWS · GCP · Databricks | Governed Agentic AI**
 
-I’m a commercially minded data and AI solutions engineer and former Wall Street settlement trader. I design data architectures and build AI agents that help teams make faster decisions about pricing, risk and where to invest.
+**From the Linux kernel to the Kubernetes cluster. From the cloud bill to the boardroom.**
+
+I started in Wall Street settlements, where every number had to reconcile. Later, I led seven engineers and owned the P&L at Minotaur Consulting. That changed the questions I ask when a system slows down. Where’s the bottleneck? What would fixing it cost? What happens to the customer if we wait?
+
+Today I build data pipelines and AI agents that help teams make decisions about pricing, risk and investment. The projects below show how I test those decisions when things go wrong.
 
 Austin, Texas · open to remote, hybrid or in-office · open to relocating to Dallas–Fort Worth · regular travel
 
